@@ -1,6 +1,6 @@
 **GS1UiShowChart:** Display the retrieved data in a chart (gs1-ui-show-chart.component)
 
-**Attributes: **
+**Attributes:**
 
 |Attributes|Description|
 |----------|-----------|
