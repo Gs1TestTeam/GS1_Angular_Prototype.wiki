@@ -1,7 +1,5 @@
 **GS1UiShowChart:** Display the retrieved data in a chart (gs1-ui-show-chart.component)
 
-**Attributes:**
-
 |Attributes|Description|
 |----------|-----------|
 |totalSize|Define total table size (e.g: 650px)|
