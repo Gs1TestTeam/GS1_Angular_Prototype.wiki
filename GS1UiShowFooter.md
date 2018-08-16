@@ -25,4 +25,4 @@ Display GS1 Canada logo, corporate information
 >
 </app-gs1-ui-show-footer>
 ```
-![eps021](https://github.com/Gs1TestTeam/GS1_Angular_Prototype/blob/master/src/assets/image/ex-show-footer1.jpg)
+![eps021](https://github.com/Gs1TestTeam/GS1_Angular_Prototype/blob/master/src/assets/image/ex-show-footer.jpg)
