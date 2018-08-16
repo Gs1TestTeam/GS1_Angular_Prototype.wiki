@@ -37,3 +37,22 @@ Display GS1 Canada's logo, navigation information. This component includes the G
 
 ![eps011](https://github.com/Gs1TestTeam/GS1_Angular_Prototype/blob/master/src/assets/image/ex-show-header1.jpg)
 
+
+**Source Code:**
+
+```html
+<app-gs1-ui-show-header
+  [logoW]    = "40" <-- change the width to 40
+  [logoH]    = "40" <-- change the height to 40       
+  [logoS1]   = "'With GS1 Canada,'" <-- change slogan
+  [logoS2]   = "'Improve Your Business Communication'" <-- change slogan
+  [displayN] = "['Analysis View1', 'Analysis View2']" <-- remove slogan 'Analysis View3'
+  [gUrl]     = "['list1', 'list2']" <-- change slogan 'list3'
+>
+</app-gs1-ui-show-header> 
+```
+
+**Output:**
+
+![eps012](https://github.com/Gs1TestTeam/GS1_Angular_Prototype/blob/master/src/assets/image/ex-show-header2.jpg)
+
