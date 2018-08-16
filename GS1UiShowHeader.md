@@ -1,13 +1,30 @@
-**GS1UiShowHeader:** Display GS1 Canada logo, nativation information (gs1-ui-show-header.Component)
+## GS1UiShowHeader:
 
-|Attributes|Description|
-|----------|-----------|
-|totalSize|Define total table size (e.g: 650px)|
-|tableTitle|Define table title  (e.g: Google Analysis by Items)|
-|tableRef|Define the result set name that includes data to show (e.g: GoogleAnal_1Result)|
-|tableColor|Define table color or rbg code (e.g: red or #ff00cc)|
-|fieldName|Define the field name of result set to show in screen (e.g:)|
-|fieldType|Define the displayed type (e.g: string, number, date ...)|
-|fieldSize|Define the displayed size|
-|fieldFormat|Define the displayed format (e.g: ###,###.00)|
+Display GS1 Canada's logo, navigation information. This component includes the GS1UiShowLogo and GS1UiShowNavigation components.
+
+## Class Diagram:
+
+![eps01](https://github.com/Gs1TestTeam/GS1_Angular_Prototype/blob/master/src/assets/image/class-diagram-show-header.jpg)
+
+## Definition of Attributes
+
+|Attributes|type|Description|
+|----------|----|-----------|
+|logoW |Number|Define the width of GS1 Canada's logo image (e.g: 60)|
+|logoH |Number|Define the height of GS1 Canada's logo image (e.g: 60)|
+|logoS1|string|Define a slogan, which is displayed the top of GS1 Canada's website (e.g: Welcome to GS1 Canada)|
+|logoS2|string|Define a slogan, which is displayed the top of GS1 Canada's website (e.g: The Global Language of Business)|
+
+## Examples:
+```html
+<app-gs1-ui-show-header
+  [logoW]    = "60"
+  [logoH]    = "60"        
+  [logoS1]   = "'Welcome to GS1 Canada'"
+  [logoS2]   = "'The Global Language of Business'"
+>
+</app-gs1-ui-show-header> 
+```
+
+![eps011](https://github.com/Gs1TestTeam/GS1_Angular_Prototype/blob/master/src/assets/image/ex-show-header.jpg)
 
