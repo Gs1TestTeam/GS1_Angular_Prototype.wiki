@@ -1,6 +1,6 @@
 This document provides the technical specification for GS1 User Interface (UI) Component with Angular.
 
-##Revision History##
+###Revision History
 
 |Date      |Comment      |Writer|Version|
 |----------|-------------|------|-------|
