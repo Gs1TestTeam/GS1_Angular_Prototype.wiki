@@ -16,6 +16,9 @@ Display GS1 Canada logo, corporate information
 |fax    |string|Define corporate official fax number (e.g: 1.800.567.7085)|
 
 ## Examples:
+
+**Source code:**
+
 ```html
 <app-gs1-ui-show-footer
   [address]   = "'GS1 Canada® is a registered trademark of GS1 Canada. Copyright © GS1 Canada 2018.'"
@@ -25,4 +28,7 @@ Display GS1 Canada logo, corporate information
 >
 </app-gs1-ui-show-footer>
 ```
+
+**Output:**
+
 ![eps021](https://github.com/Gs1TestTeam/GS1_Angular_Prototype/blob/master/src/assets/image/ex-show-footer.jpg)
