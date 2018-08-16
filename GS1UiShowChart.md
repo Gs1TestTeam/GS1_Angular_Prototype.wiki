@@ -29,7 +29,7 @@ Display the retrieved data in a chart
 ```html
 <app-gs1-ui-show-chart
     [chartTitle]    = "'GS1 Canada'"
-    [chartStyle]    = "'line'" // <--- change it to line
+    [chartStyle]    = "'line'" <--- change it to line chart
     [chartSize]     = "40"
 >
 </app-gs1-ui-show-chart>
@@ -37,5 +37,13 @@ Display the retrieved data in a chart
 
 ![eps012](https://github.com/Gs1TestTeam/GS1_Angular_Prototype/blob/master/src/assets/image/ex-show-chart2.jpg)
 
+```html
+<app-gs1-ui-show-chart
+    [chartTitle]    = "'GS1 Canada'" <-- change it to GS1 Canada Development Team
+    [chartStyle]    = "'bar'" <--- change it to bar chart
+    [chartSize]     = "40"
+>
+</app-gs1-ui-show-chart>
+```
 
-
+![eps013](https://github.com/Gs1TestTeam/GS1_Angular_Prototype/blob/master/src/assets/image/ex-show-chart3.jpg)
