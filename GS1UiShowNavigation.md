@@ -33,8 +33,8 @@ Display GS1 Canada menu (navigation) bar on the top of its website.
 
 ```html
 <app-gs1-ui-show-navigation
-    [displayN]  = "['Analysis View1', 'Analysis View2', 'Analysis View3']" <-- remove 'Analysis View3'
-    [gUrl]      = "['list1', 'list2', 'list3']" <-- remove 'list3'
+    [displayN]  = "['Analysis View1', 'Analysis View2']" <-- remove 'Analysis View3'
+    [gUrl]      = "['list1', 'list2']" <-- remove 'list3'
 >
 </app-gs1-ui-show-navigation>
 ```
