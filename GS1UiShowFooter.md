@@ -1,12 +1,28 @@
-**GS1UiShowFooter:** Display GS1 Canada logo, corporate information (gs1-ui-show-footer.Component)
+## GS1UiShowFooter:
 
-|Attributes|Description|
-|----------|-----------|
-|totalSize|Define total table size (e.g: 650px)|
-|tableTitle|Define table title  (e.g: Google Analysis by Items)|
-|tableRef|Define the result set name that includes data to show (e.g: GoogleAnal_1Result)|
-|tableColor|Define table color or rbg code (e.g: red or #ff00cc)|
-|fieldName|Define the field name of result set to show in screen (e.g:)|
-|fieldType|Define the displayed type (e.g: string, number, date ...)|
-|fieldSize|Define the displayed size|
-|fieldFormat|Define the displayed format (e.g: ###,###.00)|
+Display GS1 Canada logo, corporate information
+
+## Class Diagram:
+
+![eps02](https://github.com/Gs1TestTeam/GS1_Angular_Prototype/blob/master/src/assets/image/class-diagram-show-footer.jpg)
+
+## Definition of Attributes
+
+|Attributes|type|Description|
+|----------|----|-----------|
+|address|string|Define corporate official address (e.g: 1500 Don Mills Road, Suite 800 Toronto)|
+|email  |string|Define corporate official email (e.g: info@gs1ca.org)|
+|phone  |string|Define corporate official phone number (e.g: 1.800.567.7084)|
+|fax    |string|Define corporate official fax number (e.g: 1.800.567.7085)|
+
+## Examples:
+```html
+<app-gs1-ui-show-footer
+  [address]   = "'GS1 Canada® is a registered trademark of GS1 Canada. Copyright © GS1 Canada 2018.'"
+  [email]     = "'info@gs1ca.org'"
+  [phone]     = "'1.800.567.7084'"
+  [fax]       = "'1.800.567.7085'"
+>
+</app-gs1-ui-show-footer>
+```
+![eps021](https://github.com/Gs1TestTeam/GS1_Angular_Prototype/blob/master/src/assets/image/ex-show-footer1.jpg)
