@@ -11,7 +11,7 @@ Display the retrieved data in a chart
 |Attributes|type|Description|
 |----------|----|-----------|
 |chartTitle|string|Define chart title  (e.g: Used DBMS Analysis)|
-|chartStyle|string|Define chart style e.g: pie, bar, line|
+|chartStyle|string|Define chart style (e.g: pie, bar, line)|
 |chartSize |Number|Define total chart size (e.g: 40%)|
 
 ## Examples:
