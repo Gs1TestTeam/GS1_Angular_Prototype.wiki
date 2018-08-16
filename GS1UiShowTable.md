@@ -10,9 +10,9 @@ Display the retrieved data in a table.
 
 |Attributes|type|Description|
 |----------|----|-----------|
-|totalSize  |Number|Define total table size (e.g: 650px)|
-|tableTitle |String|Define table title  (e.g: Google Analysis by Items)|
-|tableRef   |String|Define the result set name that includes data to show (e.g: GoogleAnal_1Result)|
+|totalSize  |Number|Define the total size of a table (e.g: 650px)|
+|tableTitle |String|Define the title of table (e.g: Google Analysis by Items)|
+|tableRef   |String|Define the result set name that includes data (e.g: GoogleAnal_1Result)|
 |tableColor |String|Define table color or rbg code (e.g: red or #ff00cc)|
 |fieldName  |String|Define the field name of result set to show in screen (e.g:)|
 |fieldType  |String|Define the displayed type (e.g: string, number, date ...)|
