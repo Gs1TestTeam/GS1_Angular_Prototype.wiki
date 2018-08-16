@@ -18,6 +18,9 @@ Display GS1 Canada's logo, navigation information. This component includes the G
 |gUrl    |Array<string>|Define function path, which are used in Angular Routing (e.g: ['list1', 'list2', 'list3'])|
 
 ## Examples:
+
+**Source Code:**
+
 ```html
 <app-gs1-ui-show-header
   [logoW]    = "60"
@@ -29,6 +32,8 @@ Display GS1 Canada's logo, navigation information. This component includes the G
 >
 </app-gs1-ui-show-header> 
 ```
+
+**Output:**
 
 ![eps011](https://github.com/Gs1TestTeam/GS1_Angular_Prototype/blob/master/src/assets/image/ex-show-header1.jpg)
 
