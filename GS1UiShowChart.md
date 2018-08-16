@@ -14,7 +14,7 @@ Display the retrieved data in a chart
 |chartStyle|string|Define chart style e.g: pie, bar, line|
 |chartSize |Number|Define total chart size (e.g: 40%)|
 
-## Example:
+## Examples:
 ```html
 <app-gs1-ui-show-chart
     [chartTitle]    = "'GS1 Canada'"
@@ -39,7 +39,7 @@ Display the retrieved data in a chart
 
 ```html
 <app-gs1-ui-show-chart
-    [chartTitle]    = "'GS1 Canada'" <-- change it to GS1 Canada Development Team
+    [chartTitle]    = "'GS1 Canada Development Team'" <-- change it to GS1 Canada Development Team
     [chartStyle]    = "'bar'" <--- change it to bar chart
     [chartSize]     = "40"
 >
