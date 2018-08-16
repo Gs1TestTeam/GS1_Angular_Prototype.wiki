@@ -4,7 +4,7 @@ Display GS1 Canada's logo in the top of its website.
 
 ## Class Diagram:
 
-![eps01](https://github.com/Gs1TestTeam/GS1_Angular_Prototype/blob/master/src/assets/image/class-diagram-show-header.jpg)
+![eps01](https://github.com/Gs1TestTeam/GS1_Angular_Prototype/blob/master/src/assets/image/class-diagram-show-logo.jpg)
 
 ## Definition of Attributes
 
