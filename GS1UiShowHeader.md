@@ -10,10 +10,12 @@ Display GS1 Canada's logo, navigation information. This component includes the G
 
 |Attributes|type|Description|
 |----------|----|-----------|
-|logoW |Number|Define the width of GS1 Canada's logo image (e.g: 60)|
-|logoH |Number|Define the height of GS1 Canada's logo image (e.g: 60)|
-|logoS1|string|Define a slogan, which is displayed the top of GS1 Canada's website (e.g: Welcome to GS1 Canada)|
-|logoS2|string|Define a slogan, which is displayed the top of GS1 Canada's website (e.g: The Global Language of Business)|
+|logoW   |Number|Define the width of GS1 Canada's logo image (e.g: 60)|
+|logoH   |Number|Define the height of GS1 Canada's logo image (e.g: 60)|
+|logoS1  |string|Define a slogan, which is displayed the top of GS1 Canada's website (e.g: Welcome to GS1 Canada)|
+|logoS2  |string|Define a slogan, which is displayed the top of GS1 Canada's website (e.g: The Global Language of Business)|
+|displayN|Array<string>|Define function names in GS1 Canada's menu bar (e.g: ['Analysis View1', 'Analysis View2', 'Analysis View3'])|
+|gUrl    |Array<string>|Define function path, which are used in Angular Routing (e.g: ['list1', 'list2', 'list3'])|
 
 ## Examples:
 ```html
@@ -22,9 +24,11 @@ Display GS1 Canada's logo, navigation information. This component includes the G
   [logoH]    = "60"        
   [logoS1]   = "'Welcome to GS1 Canada'"
   [logoS2]   = "'The Global Language of Business'"
+  [displayN] = "['Analysis View1', 'Analysis View2', 'Analysis View3']" 
+  [gUrl]     = "['list1', 'list2', 'list3']"   
 >
 </app-gs1-ui-show-header> 
 ```
 
-![eps011](https://github.com/Gs1TestTeam/GS1_Angular_Prototype/blob/master/src/assets/image/ex-show-header.jpg)
+![eps011](https://github.com/Gs1TestTeam/GS1_Angular_Prototype/blob/master/src/assets/image/ex-show-header1.jpg)
 
