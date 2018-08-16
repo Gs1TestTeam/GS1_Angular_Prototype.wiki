@@ -1,4 +1,4 @@
-##GS1UiShowChart:
+## GS1UiShowChart:
 
 Display the retrieved data in a chart
 
