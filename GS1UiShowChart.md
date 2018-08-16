@@ -2,11 +2,11 @@
 
 Display the retrieved data in a chart
 
-##Class Diagram:
+## Class Diagram:
 
 ![eps01](https://github.com/Gs1TestTeam/GS1_Angular_Prototype/blob/master/src/assets/image/class-diagram-show-chart.jpg)
 
-##Definition of Attributes
+## Definition of Attributes
 
 |Attributes|type|Description|
 |----------|----|-----------|
@@ -14,13 +14,14 @@ Display the retrieved data in a chart
 |chartStyle|string|Define chart style e.g: pie, bar, line|
 |chartSize |Number|Define total chart size (e.g: 40%)|
 
-##Example:
+## Example:
 ```html
 <app-gs1-ui-show-chart
     [chartTitle]    = "'GS1 Canada'"
     [chartStyle]    = "'pie'"
     [chartSize]     = "40"
 >
+</app-gs1-ui-show-chart>
 ```
 
 ![eps011](https://github.com/Gs1TestTeam/GS1_Angular_Prototype/blob/master/src/assets/image/ex-show-chart1.jpg)
@@ -31,6 +32,7 @@ Display the retrieved data in a chart
     [chartStyle]    = "'line'" // <--- change it to line
     [chartSize]     = "40"
 >
+</app-gs1-ui-show-chart>
 ```
 
 ![eps012](https://github.com/Gs1TestTeam/GS1_Angular_Prototype/blob/master/src/assets/image/ex-show-chart2.jpg)
