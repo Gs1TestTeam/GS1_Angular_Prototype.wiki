@@ -15,6 +15,9 @@ Display the retrieved data in a chart
 |chartSize |Number|Define total chart size (e.g: 40%)|
 
 ## Examples:
+
+**Source Code:**
+
 ```html
 <app-gs1-ui-show-chart
     [chartTitle]    = "'GS1 Canada'"
@@ -23,8 +26,11 @@ Display the retrieved data in a chart
 >
 </app-gs1-ui-show-chart>
 ```
+**Output:**
 
 ![eps011](https://github.com/Gs1TestTeam/GS1_Angular_Prototype/blob/master/src/assets/image/ex-show-chart1.jpg)
+
+**Source Code:**
 
 ```html
 <app-gs1-ui-show-chart
@@ -34,8 +40,11 @@ Display the retrieved data in a chart
 >
 </app-gs1-ui-show-chart>
 ```
+**Output:**
 
 ![eps012](https://github.com/Gs1TestTeam/GS1_Angular_Prototype/blob/master/src/assets/image/ex-show-chart2.jpg)
+
+**Source Code:**
 
 ```html
 <app-gs1-ui-show-chart
@@ -45,5 +54,7 @@ Display the retrieved data in a chart
 >
 </app-gs1-ui-show-chart>
 ```
+
+**Output:**
 
 ![eps013](https://github.com/Gs1TestTeam/GS1_Angular_Prototype/blob/master/src/assets/image/ex-show-chart3.jpg)
