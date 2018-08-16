@@ -46,8 +46,8 @@ Display GS1 Canada's logo, navigation information. This component includes the G
   [logoH]    = "40" <-- change the height to 40       
   [logoS1]   = "'With GS1 Canada,'" <-- change slogan
   [logoS2]   = "'Improve Your Business Communication'" <-- change slogan
-  [displayN] = "['Analysis View1', 'Analysis View2']" <-- remove slogan 'Analysis View3'
-  [gUrl]     = "['list1', 'list2']" <-- change slogan 'list3'
+  [displayN] = "['Analysis View1', 'Analysis View2']" <-- remove 'Analysis View3'
+  [gUrl]     = "['list1', 'list2']" <-- remove 'list3'
 >
 </app-gs1-ui-show-header> 
 ```
