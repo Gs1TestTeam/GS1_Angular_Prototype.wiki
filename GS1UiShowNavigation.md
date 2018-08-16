@@ -4,7 +4,7 @@ Display GS1 Canada menu (navigation) bar on the top of its website.
 
 ## Class Diagram:
 
-![eps01](https://github.com/Gs1TestTeam/GS1_Angular_Prototype/blob/master/src/assets/image/class-diagram-show-navigation.jpg)
+![eps01](https://github.com/Gs1TestTeam/GS1_Angular_Prototype/blob/master/src/assets/image/class-diagram-show-nav.jpg)
 
 ## Definition of Attributes
 
