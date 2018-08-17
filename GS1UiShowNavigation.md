@@ -13,6 +13,11 @@ Display GS1 Canada menu (navigation) bar on the top of its website.
 |displayNames|Array<string>|Define function names in GS1 Canada's menu bar (e.g: ['Analysis View1', 'Analysis View2', 'Analysis View3'])|
 |gUrls       |Array<string>|Define function path, which are used in Angular Routing (e.g: ['list1', 'list2', 'list3'])|
 
+## How it works:
+The list of navigation items and their links are stored in an array of menuItem classes. A variable 
+navList: MenuItem[];
+exists in .ts file, it is initialized by a service that provides the array of menuItem classes. navigation bar ontent can be changed by editing the array of menuItem classes.
+
 ## Examples:
 
 **Source Code:**
