@@ -6,3 +6,9 @@ Component contains variable that receives the title from a title variable in the
 ```ts
 @Input() pageTitle:string;
 ```
+then displays it on the page
+```html
+<p>
+  {{pageTitle}}
+</p>
+```
