@@ -16,3 +16,6 @@ then displays it on the page
   {{pageTitle}}
 </p>
 ```
+
+end result:
+![example_image](https://github.com/Gs1TestTeam/GS1_Angular_Prototype/blob/master/src/assets/image/ex-show-title.JPG)
