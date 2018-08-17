@@ -22,11 +22,10 @@ Display the retrieved data in a table.
 
 Actual Attributes in the Interface.
 ----------------------------------
-Col1Title: string;
-Col2: string;
-fieldData: Array<string>;
-Col3: string;
-labelData: Array<string>;
-
+Col1Title: string;<br>
+Col2: string;<br>
+fieldData: Array<string>;<br>
+Col3: string;<br>
+labelData: Array<string>;<br>
 
 
