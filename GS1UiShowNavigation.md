@@ -18,12 +18,26 @@ The list of navigation items and their links are stored in an array of menuItem 
 navList: MenuItem[];
 exists in .ts file, it is initialized by a service that provides the array of menuItem classes. Navigation bar content can be changed by editing the array of menuItem classes.
 
+```html
+<div class="navigation">
+        <div class="container">
+            <nav class="navbar yamm navbar-default" role="navigation">
+                <div id="navbar-collapse-example" class="navbar-collapse collapse">
+                    <ul class="nav navbar-nav" style="overflow: hidden;">
+                        <li class="dropdown yamm-fw" routerLinkActive="active" *ngFor="let menuItem of navList;">
+                            <a routerLink="{{menuItem.link}}">{{menuItem.name}}</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+</div>
+```
 ## Examples:
 
 **Source Code:**
 
 ```ts
-
 import { MenuItem } from './MenuItem';
 
 export const MenuList: MenuItem[] = [
@@ -41,7 +55,6 @@ export const MenuList: MenuItem[] = [
 **Source Code:**
 
 ```ts
-
 import { MenuItem } from './MenuItem';
 
 export const MenuList: MenuItem[] = [
