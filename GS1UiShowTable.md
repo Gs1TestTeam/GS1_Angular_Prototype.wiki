@@ -20,5 +20,13 @@ Display the retrieved data in a table.
 |fieldFormat|String|Define the displayed format (e.g: ###,###.00)|
 
 
+Actual Attributes in the Interface.
+----------------------------------
+Col1Title: string;
+Col2: string;
+fieldData: Array<string>;
+Col3: string;
+labelData: Array<string>;
+
 
 
