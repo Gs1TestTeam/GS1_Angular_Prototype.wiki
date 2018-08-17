@@ -16,7 +16,7 @@ Display GS1 Canada menu (navigation) bar on the top of its website.
 ## How it works:
 The list of navigation items and their links are stored in an array of menuItem classes. A variable 
 navList: MenuItem[];
-exists in .ts file, it is initialized by a service that provides the array of menuItem classes. navigation bar ontent can be changed by editing the array of menuItem classes.
+exists in .ts file, it is initialized by a service that provides the array of menuItem classes. Navigation bar content can be changed by editing the array of menuItem classes.
 
 ## Examples:
 
