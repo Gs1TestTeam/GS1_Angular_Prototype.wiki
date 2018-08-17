@@ -22,9 +22,9 @@ Display GS1 Canada menu (navigation) bar on the top of its website.
 import { MenuItem } from './MenuItem';
 
 export const MenuList: MenuItem[] = [
-    { name: 'Analysis View #1', link: 'list1' },
-    { name: 'Analysis View #2', link: 'list2' },
-    { name: 'Analysis View #3', link: 'list3' },
+    { name: 'Analysis View1', link: 'list1' },
+    { name: 'Analysis View2', link: 'list2' },
+    { name: 'Analysis View3', link: 'list3' },
   
 ];
 ```
@@ -35,12 +35,14 @@ export const MenuList: MenuItem[] = [
 
 **Source Code:**
 
-```html
-<app-gs1-ui-show-navigation
-    [displayN]  = "['Analysis View1', 'Analysis View2']" <-- remove 'Analysis View3'
-    [gUrl]      = "['list1', 'list2']" <-- remove 'list3'
->
-</app-gs1-ui-show-navigation>
+```ts
+
+import { MenuItem } from './MenuItem';
+
+export const MenuList: MenuItem[] = [
+    { name: 'Analysis View1', link: 'list1' },
+    { name: 'Analysis View2', link: 'list2' },/* remove 'Analysis View3'*/
+];
 ```
 
 **Output:**
